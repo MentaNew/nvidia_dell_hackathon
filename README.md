@@ -8,6 +8,11 @@
 
 **[▶ Try the live demo](https://mentanew.github.io/nvidia_dell_hackathon/)** · [How it works](#how-it-works) · [Run it](#run) · [Team](#team)
 
+<p align="center">
+  <img src="docs/media/usar-hurricane-ike.jpg" alt="A FEMA urban search-and-rescue team wading through a flooded street after Hurricane Ike" width="760">
+  <br><sub>The people RescueBase is for: a FEMA search-and-rescue team after Hurricane Ike, Sabine Pass, Texas, 2008. Photo: Jocelyn Augustino / FEMA, public domain.</sub>
+</p>
+
 When a disaster cuts connectivity, cloud AI disappears exactly when it is needed. RescueBase runs on one machine at
 the command post, a Dell Pro Max with GB10. Drone imagery and crew radio become source-linked **draft** events on a
 shared timeline, analysed entirely locally, and nothing is confirmed until a person confirms it.
@@ -15,6 +20,11 @@ shared timeline, analysed entirely locally, and nothing is confirmed until a per
 Built in about twelve hours at the Dell × NVIDIA BuilderBase hackathon at Cornell (September 2026), where it won.
 
 ## Try it in your browser
+
+<p align="center">
+  <a href="https://mentanew.github.io/nvidia_dell_hackathon/"><img src="docs/media/demo-ui.png" alt="The RescueBase demo: an aerial photo dropped in the inbox becomes a draft event while the external internet is offline" width="760"></a>
+  <br><sub>The external internet is cut, and an aerial photo dropped in the inbox still becomes a draft event, linked to its evidence. Click to open the demo.</sub>
+</p>
 
 The [demo page](https://mentanew.github.io/nvidia_dell_hackathon/) runs a recreation of the command-post app on
 recorded inputs. A three-step guided tour shows the core loop first; then drop aerial photos and field reports
